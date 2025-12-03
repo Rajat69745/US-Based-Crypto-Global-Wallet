@@ -1,0 +1,97 @@
+/* -----------------------------------------------------
+   Tailwind v4 base setup
+   ----------------------------------------------------- */
+@import "tailwindcss";
+
+/* -----------------------------------------------------
+   Font imports (Google Fonts or local)
+   ----------------------------------------------------- */
+
+/* -----------------------------------------------------
+   Custom theme tokens
+
+
+   ----------------------------------------------------- */
+
+@theme {
+  /* Fonts */
+
+  /* Colors */
+
+  --color-primary: #037ece;
+  --color-secondary: #ebf5fb;
+
+  --color-bgPrimary: #ffffff;
+  --color-bgSecondary: #f1f1f3;
+  --color-textPrimary: #1b1b1b;
+  --color-textSecondary: #637381;
+  --color-textTeritary: #a0aab6;
+  --color-erroRed: #7a0916;
+  --color-textWhite: #ffffff;
+  --color-placeHolder: #f7f7f9;
+  --color-primaryMedium: #ebf5fb;
+  --color-primaryDim: #7ac9fd;
+  --color-lightRed: #fff2e6;
+  --color-darkGreen: #118d57;
+  --color-darkRed: #b71d18;
+  --color-primaryLight: #2c8ccb;
+  --color-lightGreen: #edfaf2;
+  --color-lightRed: #fff1ee;
+
+  --color-borderLightBlue: #e1f0f9;
+
+  --color-darkYellow: #ad8907;
+
+  --color-lightYellow: #fffdf4;
+  --color-borderYellow: #fff8e2;
+
+  --color-lightGrey: #f8f8f8;
+
+  --shadow-custom: 0 4px 6px -1px rgba(27, 27, 27, 0.1),
+    0 2px 4px -2px rgba(27, 27, 27, 0.1);
+
+  /* Optional spacing, radius, etc. */
+}
+
+react-hot-toast html {
+  font-family: var(--font-sans);
+}
+/* -----------------------------------------------------
+   Global styles (light + dark mode)
+   ----------------------------------------------------- */
+@layer base {
+  /* Light mode (default) */
+  /* body {
+    @apply font-sans text-gray-900 bg-white transition-colors duration-300;
+  }
+\
+
+
+
+  /* Dark mode */
+
+  * {
+    font-family: "Nunito Sans", sans-serif;
+  }
+  /* 
+  @media (prefers-color-scheme: dark) {
+    body {
+      @apply bg-gray-900 text-gray-100;
+    }
+  } */
+  */
+
+  /* Optional: headings, links, buttons */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-semibold text-gray-900 dark:text-white;
+  }
+
+  a {
+    @apply text-primary hover:underline;
+  }
+}
